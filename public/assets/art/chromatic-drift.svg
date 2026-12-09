@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1125" role="img" aria-labelledby="title desc">
+  <title id="title">Chromatic Drift</title>
+  <desc id="desc">A deep black field interrupted by a blurred blue and magenta colour drift, with fine orbital lines and editorial captions.</desc>
+  <defs>
+    <radialGradient id="blue" cx="38%" cy="40%" r="62%">
+      <stop offset="0%" stop-color="#3350ff"/>
+      <stop offset="55%" stop-color="#1a27d8"/>
+      <stop offset="100%" stop-color="#0a0a3f"/>
+    </radialGradient>
+    <radialGradient id="pink" cx="62%" cy="58%" r="58%">
+      <stop offset="0%" stop-color="#ff5ba7"/>
+      <stop offset="45%" stop-color="#c21bff"/>
+      <stop offset="100%" stop-color="#ff4b23"/>
+    </radialGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="58"/>
+    </filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="7" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.18"/></feComponentTransfer>
+    </filter>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#050509" stop-opacity="0"/>
+      <stop offset="75%" stop-color="#050509" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#050509" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1125" fill="#050509"/>
+  <g filter="url(#soft)">
+    <ellipse cx="430" cy="490" rx="360" ry="330" fill="url(#blue)"/>
+    <ellipse cx="565" cy="560" rx="300" ry="285" fill="url(#pink)" opacity="0.82"/>
+    <ellipse cx="355" cy="650" rx="210" ry="150" fill="#090927" opacity="0.7"/>
+  </g>
+  <g fill="none" stroke="#f0ecdf" opacity="0.28">
+    <ellipse cx="460" cy="510" rx="410" ry="370" stroke-width="0.8" transform="rotate(-18 460 510)"/>
+    <ellipse cx="460" cy="510" rx="322" ry="292" stroke-width="0.6" transform="rotate(14 460 510)"/>
+    <ellipse cx="460" cy="510" rx="236" ry="214" stroke-width="0.5" transform="rotate(-36 460 510)"/>
+    <path d="M80 760 C 250 660, 640 700, 825 520" stroke-width="0.8"/>
+    <path d="M72 795 C 270 700, 610 760, 832 570" stroke-width="0.5"/>
+  </g>
+  <g fill="#f0ecdf">
+    <circle cx="173" cy="208" r="2.5"/><circle cx="733" cy="302" r="1.8"/><circle cx="691" cy="786" r="2"/><circle cx="204" cy="845" r="1.5"/>
+  </g>
+  <rect width="900" height="1125" fill="url(#fade)"/>
+  <rect width="900" height="1125" filter="url(#grain)" opacity="0.42"/>
+  <g fill="#f0ecdf" font-family="monospace" font-size="15" letter-spacing="3">
+    <text x="54" y="64">FETACHINO / EDITIONS</text>
+    <text x="846" y="64" text-anchor="end">NO. 01</text>
+    <text x="54" y="1080" opacity="0.65">GICLÉE ON COTTON RAG</text>
+    <text x="846" y="1080" text-anchor="end" opacity="0.65">50 × 70 CM</text>
+  </g>
+  <g fill="#f0ecdf">
+    <text x="52" y="982" font-family="Georgia, serif" font-size="86" letter-spacing="-2">Chromatic</text>
+    <text x="52" y="1050" font-family="Georgia, serif" font-size="86" font-style="italic" letter-spacing="-2">Drift</text>
+  </g>
+  <g fill="none" stroke="#d8ff3e" stroke-width="2">
+    <circle cx="806" cy="920" r="44"/>
+    <path d="M806 876v88M762 920h88"/>
+  </g>
+</svg>

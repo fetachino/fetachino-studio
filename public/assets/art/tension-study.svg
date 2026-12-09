@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1125" role="img" aria-labelledby="title desc">
+  <title id="title">Tension Study</title>
+  <desc id="desc">A warped black grid on warm paper, crossed by a single vermilion bar and oversized condensed typography.</desc>
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#0b0b0a" stroke-width="0.55" opacity="0.26"/>
+    </pattern>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.88" numOctaves="2" seed="11"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.12"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="900" height="1125" fill="#efe9da"/>
+  <rect width="900" height="1125" fill="url(#grid)"/>
+  <g fill="none" stroke="#0b0b0a" stroke-width="2">
+    <path d="M92 238 C 260 210, 344 300, 450 292 C 570 282, 618 190, 808 216"/>
+    <path d="M92 318 C 260 290, 344 380, 450 372 C 570 362, 618 270, 808 296"/>
+    <path d="M92 398 C 260 370, 344 460, 450 452 C 570 442, 618 350, 808 376"/>
+    <path d="M92 478 C 260 450, 344 540, 450 532 C 570 522, 618 430, 808 456"/>
+    <path d="M92 558 C 260 530, 344 620, 450 612 C 570 602, 618 510, 808 536"/>
+    <path d="M92 638 C 260 610, 344 700, 450 692 C 570 682, 618 590, 808 616"/>
+    <path d="M150 180 C 178 320, 158 440, 196 570 C 228 680, 220 800, 250 920"/>
+    <path d="M282 170 C 310 300, 290 450, 328 570 C 360 680, 350 810, 382 940"/>
+    <path d="M414 168 C 442 310, 422 440, 460 570 C 492 680, 482 810, 514 940"/>
+    <path d="M546 168 C 574 310, 554 440, 592 570 C 624 680, 614 810, 646 940"/>
+    <path d="M678 168 C 706 310, 686 440, 724 570 C 756 680, 746 810, 778 940"/>
+  </g>
+  <rect x="436" y="168" width="30" height="890" fill="#ff4d27"/>
+  <rect x="436" y="168" width="30" height="890" fill="url(#grid)" opacity="0.6"/>
+  <g fill="#0b0b0a" font-family="Arial, Helvetica, sans-serif" font-weight="900">
+    <text x="42" y="760" font-size="158" letter-spacing="-10">TENSION</text>
+    <text x="42" y="886" font-size="158" letter-spacing="-10" fill="none" stroke="#0b0b0a" stroke-width="2">STUDY</text>
+  </g>
+  <g fill="#0b0b0a" font-family="monospace" font-size="14" letter-spacing="3">
+    <text x="48" y="64">GRID UNDER PRESSURE / 05</text>
+    <text x="852" y="64" text-anchor="end">OPEN EDITION</text>
+    <text x="48" y="1010">DIGITAL OFFSET / UNCOATED</text>
+    <text x="852" y="1010" text-anchor="end">30 × 40 CM</text>
+  </g>
+  <rect width="900" height="1125" filter="url(#grain)" opacity="0.55"/>
+</svg>

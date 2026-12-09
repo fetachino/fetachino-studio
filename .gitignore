@@ -1,0 +1,30 @@
+# Environment
+.env
+.env.local
+
+# Runtime
+storage/database.sqlite
+storage/database.sqlite-shm
+storage/database.sqlite-wal
+storage/logs/*.log
+storage/cache/*
+!storage/logs/.gitkeep
+!storage/cache/.gitkeep
+
+# Tooling
+vendor/
+node_modules/
+.phpunit.cache
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local QA and browser profiles
+storage/qa/
+
+# Test artifacts
+tests/tmp/
+tests/*.sqlite

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1125" role="img" aria-labelledby="title desc">
+  <title id="title">Afterimage</title>
+  <desc id="desc">Three overlapping circles in cream and cobalt on a vermilion field, with halftone texture and bold editorial type.</desc>
+  <defs>
+    <pattern id="halftone" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="2.2" fill="#0b0b0a" opacity="0.4"/>
+    </pattern>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="3" seed="33"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.15"/></feComponentTransfer>
+    </filter>
+    <clipPath id="clip"><rect x="0" y="0" width="900" height="1125"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="900" height="1125" fill="#ff4d27"/>
+    <circle cx="450" cy="478" r="304" fill="#f1ead9" opacity="0.78" style="mix-blend-mode:screen"/>
+    <circle cx="590" cy="478" r="304" fill="#2937d8" opacity="0.69" style="mix-blend-mode:multiply"/>
+    <circle cx="310" cy="478" r="304" fill="#f1ead9" opacity="0.7" style="mix-blend-mode:screen"/>
+    <circle cx="450" cy="478" r="159" fill="#0b0b0a"/>
+    <circle cx="450" cy="478" r="92" fill="#ff4d27"/>
+    <circle cx="450" cy="478" r="92" fill="url(#halftone)" opacity="0.75"/>
+    <g stroke="#0b0b0a" stroke-width="2" opacity="0.8">
+      <path d="M450 82v98M450 776v98M126 478h86M688 478h86"/>
+    </g>
+    <g fill="#0b0b0a" font-family="Arial, Helvetica, sans-serif" font-weight="900">
+      <text x="42" y="172" font-size="142" letter-spacing="-7">AFTER</text>
+      <text x="42" y="298" font-size="142" letter-spacing="-7" fill="none" stroke="#0b0b0a" stroke-width="2">IMAGE</text>
+    </g>
+    <g fill="#0b0b0a" font-family="monospace" font-size="14" letter-spacing="3">
+      <text x="48" y="1000">FOUR PASSES / HAND-PULLED</text>
+      <text x="852" y="1000" text-anchor="end">EDITION OF 50</text>
+      <text x="48" y="1068">50 × 70 CM</text>
+      <text x="852" y="1068" text-anchor="end">FETACHINO / 04</text>
+    </g>
+    <rect width="900" height="1125" fill="url(#halftone)" opacity="0.14"/>
+    <rect width="900" height="1125" filter="url(#grain)" opacity="0.5"/>
+  </g>
+</svg>

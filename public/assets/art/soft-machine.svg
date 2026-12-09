@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1125" role="img" aria-labelledby="title desc">
+  <title id="title">Soft Machine</title>
+  <desc id="desc">A chrome-like organic form floating over a cobalt grid, with silver highlights and a quiet editorial caption.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#131a65"/>
+      <stop offset="48%" stop-color="#2437ff"/>
+      <stop offset="100%" stop-color="#090d3f"/>
+    </linearGradient>
+    <radialGradient id="chrome" cx="38%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="16%" stop-color="#d9d7ea"/>
+      <stop offset="34%" stop-color="#7477a8"/>
+      <stop offset="52%" stop-color="#f8f6ff"/>
+      <stop offset="72%" stop-color="#4c4f83"/>
+      <stop offset="100%" stop-color="#b9b6d8"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#b7c4ff" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#b7c4ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="45" height="45" patternUnits="userSpaceOnUse">
+      <path d="M45 0H0V45" fill="none" stroke="#eae7ff" stroke-width="0.45" opacity="0.3"/>
+    </pattern>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="42"/></filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="19"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.15"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="900" height="1125" fill="url(#bg)"/>
+  <rect width="900" height="1125" fill="url(#grid)"/>
+  <ellipse cx="430" cy="520" rx="290" ry="280" fill="url(#glow)" filter="url(#blur)"/>
+  <g transform="rotate(-12 450 500)">
+    <path d="M286 654 C 234 528, 292 354, 438 318 C 584 282, 690 384, 682 516 C 674 648, 566 738, 438 744 C 356 748, 310 716, 286 654 Z" fill="url(#chrome)"/>
+    <path d="M340 598 C 314 522, 356 410, 458 386 C 556 362, 628 432, 620 516 C 612 600, 538 656, 456 658 C 394 660, 356 642, 340 598 Z" fill="none" stroke="#ffffff" stroke-opacity="0.5" stroke-width="1.2"/>
+    <ellipse cx="396" cy="412" rx="82" ry="42" fill="#ffffff" opacity="0.52" transform="rotate(-24 396 412)"/>
+    <ellipse cx="538" cy="596" rx="58" ry="105" fill="#141e88" opacity="0.28" transform="rotate(28 538 596)"/>
+  </g>
+  <g stroke="#f0ecff" stroke-width="1" opacity="0.7">
+    <path d="M120 260v30M105 275h30"/><path d="M760 790v30M745 805h30"/>
+    <circle cx="800" cy="196" r="6" fill="none"/>
+    <path d="M98 810h110"/><path d="M98 828h64"/>
+  </g>
+  <g fill="#f3efff" font-family="monospace" font-size="13" letter-spacing="3">
+    <text x="52" y="62">FETACHINO / OBJECT STUDY 03</text>
+    <text x="848" y="62" text-anchor="end">ARCHIVAL PIGMENT</text>
+    <text x="52" y="1062" opacity="0.65">70 × 100 CM / EDITION OF 25</text>
+  </g>
+  <text x="52" y="978" font-family="Georgia, serif" font-size="82" fill="#f7f4ff" letter-spacing="-2">Soft</text>
+  <text x="52" y="1044" font-family="Georgia, serif" font-size="82" font-style="italic" fill="#d8ff3e" letter-spacing="-2">Machine</text>
+  <rect width="900" height="1125" filter="url(#grain)" opacity="0.4"/>
+</svg>
