@@ -8,10 +8,10 @@ $editionLabel = ((int) $product['edition_size']) > 0 ? 'Edition of ' . (int) $pr
 $soldOut = (int) $product['stock'] < 1;
 $href = '/shop/' . $product['slug'];
 ?>
-<article class="product-card reveal" style="--accent: <?= e($product['accent']) ?>; --reveal-delay: <?= (int) $index * 70 ?>ms">
+<article class="product-card" style="--accent: <?= e($product['accent']) ?>">
     <a class="product-card__media" href="<?= e($href) ?>" aria-label="View <?= e($product['title']) ?>">
         <span class="product-card__number"><?= str_pad((string) ($index + 1), 2, '0', STR_PAD_LEFT) ?></span>
-        <img src="<?= asset((string) $product['image']) ?>" alt="<?= e($product['title']) ?> — <?= e($product['subtitle']) ?>" width="900" height="1125" loading="lazy">
+        <img src="<?= asset((string) $product['image']) ?>" alt="<?= e($product['title']) ?>: <?= e($product['subtitle']) ?>" width="900" height="1125" loading="lazy">
         <span class="product-card__medium"><?= e($product['medium']) ?></span>
         <?php if ($soldOut): ?><span class="product-card__soldout">Sold out</span><?php endif; ?>
     </a>

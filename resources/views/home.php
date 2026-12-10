@@ -4,7 +4,7 @@ declare(strict_types=1);
 $mediumNames = array_values(array_unique(array_map(static fn (array $p): string => (string) $p['medium'], $featured)));
 $firstPost = $posts[0] ?? null;
 ?>
-<section class="hero">
+<section class="hero" data-enter>
     <div class="hero__intro">
         <span class="hero__eyebrow"><i class="pulse-dot"></i> Independent design practice · 2026</span>
         <h1 class="hero__title">
@@ -14,9 +14,9 @@ $firstPost = $posts[0] ?? null;
             <span class="hero__line hero__line--last">world.</span>
         </h1>
         <div class="hero__aside">
-            <p class="hero__lede">FETACHINO is a small studio making limited editions, identities, and interfaces. We work where a screen ends and an object begins.</p>
+            <p class="hero__lede">FETACHINO is an independent design practice in Dakar. We publish six limited-edition prints a year, and build the identities and interfaces around them.</p>
             <div class="hero__actions">
-                <a class="button button--dark" href="/shop">Explore the editions <span aria-hidden="true">↗</span></a>
+                <a class="button button--dark" href="/shop">Browse the editions <span aria-hidden="true">↗</span></a>
                 <a class="text-link" href="/studio">Inside the practice</a>
             </div>
         </div>
@@ -28,21 +28,16 @@ $firstPost = $posts[0] ?? null;
             <div class="hero-art__grid" aria-hidden="true"></div>
             <div class="hero-art__top">
                 <span>Live study / 001</span>
-                <span>RGB / 60fps</span>
+                <span>Chromatics</span>
             </div>
             <div class="hero-art__center">
                 <span class="hero-art__ring"></span>
                 <span class="hero-art__cross">+</span>
             </div>
             <div class="hero-art__bottom">
-                <span>Chromatic field,<br>in continuous drift.</span>
+                <span>Chromatic field</span>
                 <span class="hero-art__counter" data-hero-counter>001</span>
             </div>
-            <span class="hero-art__side">Generated in the browser</span>
-        </div>
-        <div class="hero__visual-caption">
-            <span class="mono-label">Fig. 01</span>
-            <p>A generative colour study, drawn live. Move your pointer to disturb the field.</p>
         </div>
     </div>
 
@@ -53,10 +48,9 @@ $firstPost = $posts[0] ?? null;
     </div>
 </section>
 
-<div class="ticker" aria-hidden="true">
+<div class="ticker" role="group" aria-label="The studio works across editions, identities, interfaces, and systems">
     <div class="ticker__track">
-        <span>Editions</span><i>✳</i><span>Identities</span><i>✳</i><span>Interfaces</span><i>✳</i><span>Systems</span><i>✳</i>
-        <span>Editions</span><i>✳</i><span>Identities</span><i>✳</i><span>Interfaces</span><i>✳</i><span>Systems</span><i>✳</i>
+        <span>Editions</span><i aria-hidden="true">✳</i><span>Identities</span><i aria-hidden="true">✳</i><span>Interfaces</span><i aria-hidden="true">✳</i><span>Systems</span>
     </div>
 </div>
 
@@ -80,11 +74,14 @@ $firstPost = $posts[0] ?? null;
 </section>
 
 <section class="manifesto">
-    <div class="manifesto__figure" aria-hidden="true">
-        <div class="manifesto__orb"></div>
-        <span class="manifesto__coord">40.7128° N</span>
-        <span class="manifesto__coord manifesto__coord--right">74.0060° W</span>
-        <span class="manifesto__label">A practice, not a feed</span>
+    <div class="manifesto__figure">
+        <img
+            src="<?= asset('assets/photos/photo-c823.webp') ?>"
+            srcset="<?= asset('assets/photos/photo-c823-500.webp') ?> 500w, <?= asset('assets/photos/photo-c823-960.webp') ?> 960w, <?= asset('assets/photos/photo-c823.webp') ?> 1280w"
+            sizes="(max-width: 1023px) 100vw, 40vw"
+            width="1280" height="1839"
+            alt="Overlapping sheets of pale grey-green card scattered at angles, seen from above"
+            loading="lazy" decoding="async" data-source="library-057" data-subject="texture">
     </div>
     <div class="manifesto__content">
         <span class="mono-label mono-label--light">02 / Position</span>
@@ -111,19 +108,19 @@ $firstPost = $posts[0] ?? null;
         <a class="text-link" href="/studio">The full practice</a>
     </div>
     <div class="practice-grid">
-        <article class="practice-card reveal">
+        <article class="practice-card">
             <span class="practice-card__index">01</span>
             <div class="practice-card__art practice-card__art--identity" aria-hidden="true"><span>F</span><i></i></div>
             <h3>Identity &amp; direction</h3>
             <p>Names, marks, type systems, and the rules that make them feel inevitable.</p>
         </article>
-        <article class="practice-card reveal">
+        <article class="practice-card">
             <span class="practice-card__index">02</span>
             <div class="practice-card__art practice-card__art--interface" aria-hidden="true"><span></span><span></span><span></span></div>
             <h3>Interfaces &amp; code</h3>
             <p>Web experiences with a point of view, built on a small, honest technical stack.</p>
         </article>
-        <article class="practice-card reveal">
+        <article class="practice-card">
             <span class="practice-card__index">03</span>
             <div class="practice-card__art practice-card__art--edition" aria-hidden="true"><span>01</span><span>40</span><span>∞</span></div>
             <h3>Editions &amp; objects</h3>
@@ -142,10 +139,22 @@ $firstPost = $posts[0] ?? null;
     </div>
     <div class="journal-grid">
         <?php foreach ($posts as $i => $post): ?>
-            <article class="journal-card journal-card--<?= $i === 0 ? 'lead' : 'small' ?> reveal" style="--accent: <?= e($post['accent']) ?>">
+            <article class="journal-card journal-card--<?= $i === 0 ? 'lead' : 'small' ?>" style="--accent: <?= e($post['accent']) ?>">
                 <a href="/journal/<?= e($post['slug']) ?>" class="journal-card__link">
                     <div class="journal-card__meta"><span><?= e($post['category']) ?></span><span><?= format_date($post['published_at'], 'M j, Y') ?></span></div>
-                    <div class="journal-card__shape" aria-hidden="true"><span></span><i></i></div>
+                    <?php if ($i === 0): ?>
+                        <div class="journal-card__media">
+                            <img
+                                src="<?= asset('assets/photos/photo-d184.webp') ?>"
+                                srcset="<?= asset('assets/photos/photo-d184-500.webp') ?> 500w, <?= asset('assets/photos/photo-d184-960.webp') ?> 960w, <?= asset('assets/photos/photo-d184.webp') ?> 1280w"
+                                sizes="(max-width: 639px) 100vw, (max-width: 1023px) 100vw, 50vw"
+                                width="1280" height="853"
+                                alt="A grey wire spiral binding running through a squared-paper notebook"
+                                loading="lazy" decoding="async" data-source="library-057" data-subject="desk">
+                        </div>
+                    <?php else: ?>
+                        <div class="journal-card__shape" aria-hidden="true"><span></span><i></i></div>
+                    <?php endif; ?>
                     <h3><?= e($post['title']) ?></h3>
                     <p><?= e($post['excerpt']) ?></p>
                     <span class="journal-card__read"><?= (int) $post['read_minutes'] ?> min read <span aria-hidden="true">↗</span></span>
@@ -158,11 +167,17 @@ $firstPost = $posts[0] ?? null;
 <section class="home-cta">
     <div class="home-cta__inner">
         <span class="mono-label">The next chapter</span>
-        <h2>Start with<br><em>one object.</em></h2>
-        <a class="button button--acid" href="/shop">Find your edition <span aria-hidden="true">↗</span></a>
+        <h2>Start with<br><em>one edition.</em></h2>
+        <a class="button button--dark" href="/shop">Find your edition <span aria-hidden="true">↗</span></a>
     </div>
-    <div class="home-cta__art" aria-hidden="true">
-        <img src="<?= asset('assets/art/soft-machine.svg') ?>" alt="">
+    <div class="home-cta__art">
+        <img
+            src="<?= asset('assets/photos/photo-c877.webp') ?>"
+            srcset="<?= asset('assets/photos/photo-c877-500.webp') ?> 500w, <?= asset('assets/photos/photo-c877-960.webp') ?> 960w, <?= asset('assets/photos/photo-c877.webp') ?> 1280w"
+            sizes="(max-width: 1023px) 100vw, 36vw"
+            width="1280" height="854"
+            alt="Stacked books and printed volumes seen edge-on"
+            loading="lazy" decoding="async" data-source="library-057" data-subject="desk">
     </div>
-    <span class="home-cta__index">FETACHINO / 2026</span>
+    <span class="home-cta__index" aria-hidden="true">FETACHINO / 2026</span>
 </section>

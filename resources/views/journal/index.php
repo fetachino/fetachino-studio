@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 ?>
-<section class="page-intro page-intro--journal">
+<section class="page-intro page-intro--journal" data-enter>
     <div class="page-intro__top">
         <span class="mono-label">Journal / Field notes</span>
         <span class="mono-label"><?= str_pad((string) count($posts), 2, '0', STR_PAD_LEFT) ?> entries</span>
@@ -24,10 +24,15 @@ declare(strict_types=1);
                 <p><?= e($featured['excerpt']) ?></p>
                 <span class="journal-featured__read">Read the note <span aria-hidden="true">↗</span></span>
             </div>
-            <div class="journal-featured__art" aria-hidden="true">
+            <div class="journal-featured__art">
+                <img
+                    src="<?= asset('assets/photos/photo-c877.webp') ?>"
+                    srcset="<?= asset('assets/photos/photo-c877-500.webp') ?> 500w, <?= asset('assets/photos/photo-c877-960.webp') ?> 960w, <?= asset('assets/photos/photo-c877.webp') ?> 1280w"
+                    sizes="(max-width: 899px) 100vw, 48vw"
+                    width="1280" height="853"
+                    alt="A tall stack of well-read books, their page edges turned toward the light"
+                    loading="lazy" decoding="async" data-source="library-057" data-subject="books">
                 <span class="journal-featured__index">01</span>
-                <div class="journal-featured__disc"></div>
-                <span class="journal-featured__glyph">&ldquo;</span>
                 <span class="journal-featured__time"><?= (int) $featured['read_minutes'] ?> min</span>
             </div>
         </a>
@@ -41,7 +46,7 @@ declare(strict_types=1);
     </div>
     <div class="journal-list">
         <?php foreach ($rest as $i => $post): ?>
-            <article class="journal-row reveal" style="--accent: <?= e($post['accent']) ?>">
+            <article class="journal-row" style="--accent: <?= e($post['accent']) ?>">
                 <a href="/journal/<?= e($post['slug']) ?>" class="journal-row__link">
                     <span class="journal-row__index"><?= str_pad((string) ($i + 2), 2, '0', STR_PAD_LEFT) ?></span>
                     <div class="journal-row__copy">

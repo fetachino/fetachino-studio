@@ -7,7 +7,7 @@ $buildQuery = static function (array $overrides = []) use ($search, $medium, $so
 };
 $activeFilters = ($search !== '' ? 1 : 0) + ($medium !== 'all' ? 1 : 0);
 ?>
-<section class="page-intro page-intro--shop">
+<section class="page-intro page-intro--shop" data-enter>
     <div class="page-intro__top">
         <span class="mono-label">Editions / Chapter 01</span>
         <span class="mono-label"><?= str_pad((string) count($products), 2, '0', STR_PAD_LEFT) ?> works</span>

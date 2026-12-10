@@ -408,23 +408,6 @@
   tickClock();
   if (clock) window.setInterval(tickClock, 1000);
 
-  /* Reveal in view. */
-  var reveals = $$(".reveal");
-  if ("IntersectionObserver" in window && reveals.length) {
-    var observer = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (!entry.isIntersecting) return;
-        var delay = entry.target.style.getPropertyValue("--reveal-delay") || "0ms";
-        entry.target.style.transitionDelay = delay;
-        entry.target.classList.add("is-visible");
-        observer.unobserve(entry.target);
-      });
-    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
-    reveals.forEach(function (node) { observer.observe(node); });
-  } else {
-    reveals.forEach(function (node) { node.classList.add("is-visible"); });
-  }
-
   /* Admin navigation. */
   var adminToggle = $("[data-admin-menu]");
   var adminSidebar = $("[data-admin-sidebar]");

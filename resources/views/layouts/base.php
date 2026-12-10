@@ -11,12 +11,14 @@ $user = $auth_user ?? null;
 $cartCount = $cart_count ?? 0;
 ?>
 <!doctype html>
-<html lang="en">
+<html lang="en" data-type="product">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title><?= e($pageTitle) ?></title>
     <meta name="description" content="<?= e($pageDescription) ?>">
+    <meta name="page-type" content="product">
+    <meta name="site-kind" content="product">
     <link rel="canonical" href="<?= e($canonical) ?>">
     <meta name="theme-color" content="#f1ece1">
     <meta property="og:title" content="<?= e($pageTitle) ?>">
@@ -37,7 +39,7 @@ $cartCount = $cart_count ?? 0;
     <div class="announcement">
         <div class="announcement__track">
             <span>Complimentary shipping over $250</span><span class="announcement__dot">●</span>
-            <span>Chapter 01 — six editions, now live</span><span class="announcement__dot">●</span>
+            <span>Chapter 01 · six editions, now live</span><span class="announcement__dot">●</span>
             <span>Each print numbered and sealed by the studio</span><span class="announcement__dot">●</span>
         </div>
         <span class="announcement__edition">Index / 001</span>
@@ -103,8 +105,8 @@ $cartCount = $cart_count ?? 0;
             <p class="cart-drawer__loading">Opening your bag…</p>
         </div>
         <div class="cart-drawer__foot">
-            <div class="cart-drawer__subtotal"><span>Subtotal</span><strong data-cart-subtotal>—</strong></div>
-            <p class="cart-drawer__note">Shipping and taxes are calculated at checkout. Editions ship flat, insured, and tracked.</p>
+            <div class="cart-drawer__subtotal"><span>Subtotal</span><strong data-cart-subtotal>···</strong></div>
+            <p class="cart-drawer__note">Taxes are included. Shipping is calculated at checkout. Editions ship flat, insured, and tracked.</p>
             <a class="button button--dark button--wide" href="/checkout">Continue to checkout</a>
             <a class="text-link text-link--center" href="/cart">Review the full bag</a>
         </div>
@@ -166,17 +168,18 @@ $cartCount = $cart_count ?? 0;
             </div>
             <div class="footer-col footer-col--time">
                 <span class="mono-label mono-label--light">Studio time</span>
-                <span class="footer-clock" data-studio-clock>—:—</span>
-                <span class="footer-date" data-studio-date>—</span>
+                <span class="footer-clock" data-studio-clock>--:--</span>
+                <span class="footer-date" data-studio-date>--</span>
                 <span class="footer-status"><i></i>Open for notes</span>
             </div>
         </div>
 
         <div class="footer-bottom">
             <span>© <?= date('Y') ?> FETACHINO Studio. All editions reserved.</span>
-            <span>Built with PHP · SQLite · Care</span>
+            <span>PHP 8.4 · SQLite · Vanilla JS</span>
             <div class="footer-bottom__links"><a href="/sitemap.xml">Sitemap</a><a href="/health">Status</a></div>
         </div>
+        <p class="footer-credit">Photographs, cropped and toned: <a href="https://commons.wikimedia.org/wiki/File:Scattered_white_paper_(Unsplash).jpg" target="_blank" rel="noopener">Brandi Redd</a> (<a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0</a>), <a href="https://commons.wikimedia.org/wiki/File:Close-up_of_stacked_books._(51539890528).jpg" target="_blank" rel="noopener">Nenad Stojkovic</a> (<a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Spiralbinder%C3%BCcken_--_2022_--_9722.jpg" target="_blank" rel="noopener">Dietmar Rabich</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>).</p>
     </footer>
 </body>
 </html>

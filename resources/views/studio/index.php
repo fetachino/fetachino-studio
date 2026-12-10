@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 ?>
-<section class="studio-hero">
+<section class="studio-hero" data-enter>
     <div class="studio-hero__top">
         <span class="mono-label">Studio / Practice</span>
         <span class="mono-label">Independent since 2026</span>
@@ -13,13 +13,26 @@ declare(strict_types=1);
     </div>
 </section>
 
-<section class="studio-collage" aria-label="Studio work">
-    <div class="studio-collage__main"><img src="<?= asset('assets/art/soft-machine.svg') ?>" alt="Soft Machine, a chrome form on cobalt" width="900" height="1125"></div>
-    <div class="studio-collage__side">
-        <img src="<?= asset('assets/art/night-garden.svg') ?>" alt="Night Garden, botanical line work" width="900" height="1125">
-        <div class="studio-collage__caption"><span class="mono-label">Fig. A</span><p>Objects begin as rules, then become material.</p></div>
+<section class="studio-collage" aria-label="Studio materials">
+    <div class="studio-collage__main">
+        <img
+            src="<?= asset('assets/photos/photo-d184.webp') ?>"
+            srcset="<?= asset('assets/photos/photo-d184-500.webp') ?> 500w, <?= asset('assets/photos/photo-d184-960.webp') ?> 960w, <?= asset('assets/photos/photo-d184.webp') ?> 1280w"
+            sizes="(max-width: 1023px) 100vw, 65vw"
+            width="1280" height="853"
+            alt="A grey wire spiral binding running through a squared-paper notebook"
+            loading="lazy" decoding="async" data-source="library-057" data-subject="desk">
     </div>
-    <span class="studio-collage__stamp">MADE<br>SLOWLY<br>IN SMALL<br>NUMBERS</span>
+    <div class="studio-collage__side">
+        <img
+            src="<?= asset('assets/photos/photo-c823.webp') ?>"
+            srcset="<?= asset('assets/photos/photo-c823-500.webp') ?> 500w, <?= asset('assets/photos/photo-c823-960.webp') ?> 960w, <?= asset('assets/photos/photo-c823.webp') ?> 1280w"
+            sizes="(max-width: 1023px) 100vw, 35vw"
+            width="1280" height="1839"
+            alt="Overlapping sheets of pale grey-green card scattered at angles, seen from above"
+            loading="lazy" decoding="async" data-source="library-057" data-subject="texture">
+    </div>
+    <span class="studio-collage__stamp" aria-hidden="true">MADE<br>SLOWLY<br>IN SMALL<br>NUMBERS</span>
 </section>
 
 <section class="studio-intro">
