@@ -9,7 +9,7 @@ declare(strict_types=1);
     <h1>A studio for the space between<br><em>screen and shelf.</em></h1>
     <div class="studio-hero__bottom">
         <p>FETACHINO is the practice of Ahmed Tidiane Balde — designer, developer, and occasional printmaker. We make editions, identities, and interfaces with the same set of rules.</p>
-        <div class="studio-hero__coords"><span>14.6928° N</span><span>17.4467° W</span><span>Dakar / Remote</span></div>
+        <div class="studio-hero__coords"><span>Dakar</span><span>Working remotely</span><span>Since 2026</span></div>
     </div>
 </section>
 

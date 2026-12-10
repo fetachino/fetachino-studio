@@ -5,46 +5,33 @@ $mediumNames = array_values(array_unique(array_map(static fn (array $p): string 
 $firstPost = $posts[0] ?? null;
 ?>
 <section class="hero" data-enter>
-    <div class="hero__intro">
-        <span class="hero__eyebrow"><i class="pulse-dot"></i> Independent design practice · 2026</span>
-        <h1 class="hero__title">
-            <span class="hero__line">Digital</span>
-            <span class="hero__line hero__line--italic">objects</span>
-            <span class="hero__line">for the <em>physical</em></span>
-            <span class="hero__line hero__line--last">world.</span>
-        </h1>
-        <div class="hero__aside">
-            <p class="hero__lede">FETACHINO is an independent design practice in Dakar. We publish six limited-edition prints a year, and build the identities and interfaces around them.</p>
-            <div class="hero__actions">
-                <a class="button button--dark" href="/shop">Browse the editions <span aria-hidden="true">↗</span></a>
-                <a class="text-link" href="/studio">Inside the practice</a>
+    <div class="hero__media" aria-hidden="true">
+        <img src="/assets/photos/photo-c826.jpg"
+             srcset="/assets/photos/photo-c826-960.jpg 960w, /assets/photos/photo-c826-1600.jpg 1600w, /assets/photos/photo-c826.jpg 2400w"
+             sizes="100vw" width="2400" height="1800" alt="" decoding="async" fetchpriority="high">
+    </div>
+    <div class="hero__inner">
+        <div class="hero__intro">
+            <span class="hero__eyebrow"><i class="pulse-dot"></i> Independent design practice · 2026</span>
+            <h1 class="hero__title">
+                <span class="hero__line">Digital</span>
+                <span class="hero__line hero__line--italic">objects</span>
+                <span class="hero__line">for the <em>physical</em></span>
+                <span class="hero__line hero__line--last">world.</span>
+            </h1>
+            <div class="hero__aside">
+                <p class="hero__lede">FETACHINO is an independent design practice in Dakar. We publish six limited-edition prints a year, and build the identities and interfaces around them.</p>
+                <div class="hero__actions">
+                    <a class="button button--acid" href="/shop">Browse the editions <span aria-hidden="true">↗</span></a>
+                    <a class="text-link text-link--light" href="/studio">Inside the practice</a>
+                </div>
             </div>
         </div>
-    </div>
-
-    <div class="hero__visual">
-        <div class="hero-art">
-            <canvas id="hero-canvas" aria-hidden="true"></canvas>
-            <div class="hero-art__grid" aria-hidden="true"></div>
-            <div class="hero-art__top">
-                <span>Live study / 001</span>
-                <span>Chromatics</span>
-            </div>
-            <div class="hero-art__center">
-                <span class="hero-art__ring"></span>
-                <span class="hero-art__cross">+</span>
-            </div>
-            <div class="hero-art__bottom">
-                <span>Chromatic field</span>
-                <span class="hero-art__counter" data-hero-counter>001</span>
-            </div>
+        <div class="hero__footer">
+            <a class="scroll-cue" href="#editions"><span>Scroll to explore</span><i></i></a>
+            <div class="hero__mediums"><?php foreach ($mediumNames as $medium): ?><span><?= e($medium) ?></span><?php endforeach; ?></div>
+            <span class="hero__stamp">Made slowly<br>in small numbers</span>
         </div>
-    </div>
-
-    <div class="hero__footer">
-        <a class="scroll-cue" href="#editions"><span>Scroll to explore</span><i></i></a>
-        <div class="hero__mediums"><?php foreach ($mediumNames as $medium): ?><span><?= e($medium) ?></span><?php endforeach; ?></div>
-        <span class="hero__stamp">Made slowly<br>in small numbers</span>
     </div>
 </section>
 
@@ -54,7 +41,7 @@ $firstPost = $posts[0] ?? null;
     </div>
 </div>
 
-<section class="section editions" id="editions">
+<section class="section editions" id="editions" data-enter>
     <div class="section-head">
         <div>
             <span class="mono-label">01 / Current chapter</span>

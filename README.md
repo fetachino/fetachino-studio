@@ -38,7 +38,7 @@ The storefront sells six fictional editions. The journal publishes field notes. 
 
 ### Storefront
 
-- **Home** with a live generative canvas study, editorial chapter system, featured editions, journal teasers, and a newsletter capture form.
+- **Home** with a full-bleed photographic hero, editorial chapter system, featured editions, journal teasers, and a newsletter capture form.
 - **Editions archive** with full-text search, medium filters, and curated / newest / price sorting — all shareable via query string.
 - **Edition detail** with edition meter, signed-and-numbered assurances, quantity stepper, materials disclosure, and structured related works.
 - **Cart** as both a slide-over drawer and a full page, with stock-aware quantities, a complimentary-shipping meter, and JSON updates.
@@ -204,8 +204,9 @@ The visual language is built to feel like a printed studio catalogue rather than
 - **Palette** — bone `#F2EFE9`, ink `#111111`, acid `#D8FF3E`, cobalt `#2B3BFF`, vermillion `#FF4B23`.
 - **Type** — Instrument Serif for display, Manrope for text, IBM Plex Mono for labels and metadata.
 - **Layout** — a 12-column editorial grid, hairline rules, oversized folios, generous negative space, and small-caps metadata. Left and right edges share one gutter at every width; nothing is staggered or tilted.
-- **Artwork** — six original generative SVGs, each built from the edition's own colour logic. The home hero adds a live canvas study on top.
-- **Photography** — three licensed photographs of paper, books, and binding carry the material sections. They are context for the studio's thinking, never presented as edition artworks, and carry no captions.
+- **Artwork** — six original generative SVGs, each built from the edition's own colour logic. The home hero is a photograph; the edition art stays the product.
+- **Hero** — a full-bleed photograph of curved paper rising out of the dark, seen whole on the first screen, with the headline set on its calm left side and the CTA running to the same right edge. It enters once on load.
+- **Photography** — four licensed photographs of paper, books, and binding carry the hero and the material sections. They are context for the studio's thinking, never presented as edition artworks, and carry no captions.
 - **Motion** — one entrance on load, a 2px card lift, a 1.02–1.03 image zoom, drawing underlines, and a cart drawer. No scroll-triggered reveals, parallax, carousels, or timed tabs. All motion stops under `prefers-reduced-motion`.
 - **Responsive** — tested at 390, 768, 1024, and 1440 px, including the console's off-canvas navigation.
 
@@ -220,6 +221,7 @@ The photographs are used as material and context, not as FETACHINO products.
 - **Brandi Redd**, *Scattered white paper*, [CC0](https://creativecommons.org/publicdomain/zero/1.0/) — [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Scattered_white_paper_(Unsplash).jpg).
 - **Nenad Stojkovic**, *Close-up of stacked books*, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) — [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Close-up_of_stacked_books._(51539890528).jpg).
 - **Dietmar Rabich**, *Spiralbindung*, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Spiralbinder%C3%BCcken_--_2022_--_9722.jpg).
+- **Dietmar Rabich**, *Papierkanten*, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Papierkanten_--_2020_--_9535.jpg). Used for the home hero.
 
 Images are resized, cropped, and colour-graded for the site. The same attribution appears in the footer and in `public/assets/photos/credits.json`.
 

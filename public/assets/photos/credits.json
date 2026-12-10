@@ -2,6 +2,22 @@
  "note": "Credits for the photographs in this folder: photos.mjs credits prints the footer block for the ones the pages use.",
  "photos": [
   {
+   "file": "photo-c826.jpg",
+   "files": [
+    "photo-c826-960.jpg",
+    "photo-c826-1600.jpg",
+    "photo-c826.jpg"
+   ],
+   "id": "c826",
+   "alt": "Curved sheets of paper glowing teal and mint, rising out of black darkness",
+   "by": "Dietmar Rabich",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Papierkanten_--_2020_--_9535.jpg",
+   "source": "Wikimedia Commons",
+   "use": "Home hero: the ground the whole page is set against, shown full-bleed with a left-hand scrim so the headline keeps its contrast."
+  },
+  {
    "file": "photo-c823.webp",
    "files": [
     "photo-c823-500.webp",

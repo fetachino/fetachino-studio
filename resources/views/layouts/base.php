@@ -18,7 +18,7 @@ $cartCount = $cart_count ?? 0;
     <title><?= e($pageTitle) ?></title>
     <meta name="description" content="<?= e($pageDescription) ?>">
     <meta name="page-type" content="product">
-    <meta name="site-kind" content="product">
+    <meta name="site-kind" content="other">
     <link rel="canonical" href="<?= e($canonical) ?>">
     <meta name="theme-color" content="#f1ece1">
     <meta property="og:title" content="<?= e($pageTitle) ?>">
@@ -179,7 +179,7 @@ $cartCount = $cart_count ?? 0;
             <span>PHP 8.4 · SQLite · Vanilla JS</span>
             <div class="footer-bottom__links"><a href="/sitemap.xml">Sitemap</a><a href="/health">Status</a></div>
         </div>
-        <p class="footer-credit">Photographs, cropped and toned: <a href="https://commons.wikimedia.org/wiki/File:Scattered_white_paper_(Unsplash).jpg" target="_blank" rel="noopener">Brandi Redd</a> (<a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0</a>), <a href="https://commons.wikimedia.org/wiki/File:Close-up_of_stacked_books._(51539890528).jpg" target="_blank" rel="noopener">Nenad Stojkovic</a> (<a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Spiralbinder%C3%BCcken_--_2022_--_9722.jpg" target="_blank" rel="noopener">Dietmar Rabich</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>).</p>
+        <p class="footer-credit">Photographs, cropped and toned: <a href="https://commons.wikimedia.org/wiki/File:Scattered_white_paper_(Unsplash).jpg" target="_blank" rel="noopener">Brandi Redd</a> (<a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0</a>), <a href="https://commons.wikimedia.org/wiki/File:Close-up_of_stacked_books._(51539890528).jpg" target="_blank" rel="noopener">Nenad Stojkovic</a> (<a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>), <span>Dietmar Rabich</span> (<a href="https://commons.wikimedia.org/wiki/File:Spiralbinder%C3%BCcken_--_2022_--_9722.jpg" target="_blank" rel="noopener">binding</a>, <a href="https://commons.wikimedia.org/wiki/File:Papierkanten_--_2020_--_9535.jpg" target="_blank" rel="noopener">hero</a>; <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>).</p>
     </footer>
 </body>
 </html>
